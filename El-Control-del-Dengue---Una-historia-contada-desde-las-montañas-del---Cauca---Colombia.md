@@ -26,3 +26,12 @@ Una vez hallados los datos nominales se procedió a:
 * Encontrar la proporción de métodos de prevención usados para todo el municipio.
 * se crea una nueva variable especificando el uso de más de un método de prevención.
 * Se estandarizaron los nombres de todas las variables con el fin de tener una medida uniforme de todos los registros.
+
+## Montaje Web
+
+El Power Bi fue publicado en la web en el siguiente enlace:
+
+https://app.powerbi.com/view?r=eyJrIjoiNDQ5MDU3ZmYtZGViZS00ZDUwLTkzMDAtNjM5MTVhOWQ5ZGY5IiwidCI6IjVmMjg4MWE3LTViYmYtNDgyNy05NDMyLWRlNDAyZGU0NjRjMCJ9&pageName=ReportSection
+
+
+
