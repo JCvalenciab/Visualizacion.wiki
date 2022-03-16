@@ -1,6 +1,6 @@
 ### Preparación de los Datos: 
 
-los datos fueron obtenidos mediante encuesta simple aleatoria en el municipio de Patía ubicado en el departamento del Cauca, esta información hace parte de una investigación científica realizada por un integrante del equipo.
+Los datos fueron obtenidos mediante encuesta simple aleatoria en el municipio de Patía ubicado en el departamento del Cauca, esta información hace parte de una investigación científica realizada por un integrante del equipo.
 
 
 ### Descripción general de las variables.
