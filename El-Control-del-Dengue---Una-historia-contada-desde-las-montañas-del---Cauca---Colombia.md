@@ -10,7 +10,7 @@ los datos fueron obtenidos mediante encuesta simple aleatoria en el municipio de
 | ¿Alguna vez un médico le ha diagnosticado Dengue? | Tuvo\_Dengue                               | Texto            |
 | Numero de Vivienda                                | Num\_Vivienda                              | Numerica         |
 | Barrio                                            | Barrio                                     | Texto            |
-| ¿Qué hace para evitar que los Zancudos lo piquen? | Metodo\_Prevencion                         | Texto            |
+| ¿Qué hace para evitar que los Zancudos lo piquen? | Metodo\_Prevención                         | Texto            |
 | Latitud (Diligenciada por el encuestador) | Latitud                                    | Coordenada        |
 | Longitud (Diligenciada por el encuestador) | Longitud                                   | Coordenada        |
 
@@ -35,12 +35,12 @@ Se adjuntan las ilustraciones creadas por un miembro del equipo para este proyec
 
 
 
-En esta ilustracion es posible detallar de manera precisa el sancudo trasmisor del Dengue Aedes aegypti.
+En esta ilustración es posible detallar de manera precisa el sancudo trasmisor del Dengue Aedes aegypti.
 
-Adicionalmente se crearon ilustraciones sobre los metodos de prevencion:
+Adicionalmente se crearon ilustraciones sobre los métodos de prevención:
 
 ![](https://user-images.githubusercontent.com/89995160/158499814-3428a7b6-dfd9-44ba-8955-27db626295d0.png)
 
-Finalmente el Power Bi fue publicado en la web en el siguiente enlace:
+Finalmente, el Power Bi fue publicado en la web en el siguiente enlace:
 
 https://app.powerbi.com/view?r=eyJrIjoiNDNmZWYwNDEtNjlmYy00ZTYzLTg4MjItOWQxMzE2MGEwZGFiIiwidCI6IjVmMjg4MWE3LTViYmYtNDgyNy05NDMyLWRlNDAyZGU0NjRjMCJ9
